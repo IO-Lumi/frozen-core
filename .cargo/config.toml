@@ -1,0 +1,5 @@
+[alias]
+# Development entry point: Cargo builds `froz` first, then FROZ opens in a new
+# terminal window so the Cargo terminal stays usable. No files are installed
+# and PATH is not modified.
+tui = "run -p frozen-core --bin froz -- --tui"

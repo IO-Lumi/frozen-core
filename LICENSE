@@ -1,0 +1,298 @@
+IO LUMI TEAM LICENSE
+Version 1.0, 2026
+
+Copyright (C) 2026 [ACTUAL COPYRIGHT HOLDER(S)]
+
+PREAMBLE
+
+The IO Lumi Team License (IOLT) is a source-available, non-commercial software license designed to protect the rights of software authors while allowing users to freely access, study, modify and share software.
+
+This License is intended to ensure that software released under IOLT remains available to its users in source code form and that the original authorship is preserved.
+
+The License permits individuals to use, modify, fork and redistribute covered software without charge, subject to the conditions described below.
+
+Commercial exploitation, resale and distribution for commercial purposes are not permitted without prior written authorization from the relevant copyright holder(s).
+
+IOLT also protects the identity of official projects and releases maintained by IO Lumi Team, while allowing independent developers to create their own modifications and applications based on covered software.
+
+The following terms and conditions define the permissions and responsibilities associated with using, modifying and distributing software under this License.
+
+TERMS AND CONDITIONS
+
+0. Definitions
+
+"This License" refers to the IO Lumi Team License, Version 1.0.
+
+"Licensor" refers to the copyright holder or holders who grant permissions under this License.
+
+"IO Lumi Team" refers to the software development team maintaining projects published through its official organization:
+https://github.com/IO-Lumi
+
+"The Software" or "Covered Work" refers to any software, source code, documentation or other copyrightable material explicitly distributed under this License.
+
+"Source Code" refers to the preferred form of a work for making modifications to it.
+
+"Object Code" refers to any non-source representation of a work, including compiled executables and binaries.
+
+"Modification" refers to any alteration, adaptation or extension of the Covered Work requiring copyright permission.
+
+"Derivative Work" refers to a work based upon or incorporating copyrightable portions of the Covered Work.
+
+"Distribution" refers to making copies of a work available to other individuals or organizations, whether through downloads, repositories, physical media or other means.
+
+"Commercial Use" refers to using, distributing or making the Covered Work available primarily for commercial advantage or monetary compensation. This includes selling, reselling, paid access, subscriptions, advertising-based monetization and incorporation into commercial products or services.
+
+"Official Release" refers to a release explicitly published or authorized by IO Lumi Team.
+
+1. Copyright and Ownership
+
+The Covered Work remains the intellectual property of its respective copyright holder(s).
+
+All original copyright notices, author attributions and ownership information must be preserved.
+
+Nothing in this License transfers copyright ownership to recipients, contributors or distributors.
+
+The name IO Lumi Team does not automatically establish ownership of contributions created by individual developers.
+
+Each contributor retains their respective rights unless a separate written agreement provides otherwise.
+
+2. Grant of Rights
+
+Subject to compliance with this License, the Licensor grants you a worldwide, non-exclusive, royalty-free permission to:
+
+a) Download and obtain copies of the Software.
+
+b) Install, execute and use the Software for personal and non-commercial purposes.
+
+c) Inspect and study the Source Code.
+
+d) Modify and improve the Software.
+
+e) Create and maintain forks.
+
+f) Create Derivative Works.
+
+g) Use the Software as a foundation or component of other applications and software projects.
+
+h) Redistribute original and modified versions without charge, subject to the conditions of this License.
+
+These permissions are granted for the duration of the applicable copyright protection, provided that the conditions of this License are respected.
+
+3. Redistribution of Original Copies
+
+You may distribute unmodified copies of the Covered Work provided that:
+
+a) Distribution is free of charge and non-commercial.
+
+b) A complete copy of this License accompanies the distribution.
+
+c) All original copyright notices remain intact.
+
+d) The original Source Code remains available to recipients.
+
+e) No additional restrictions are imposed that prevent recipients from exercising the permissions granted by this License.
+
+4. Distribution of Modified Versions
+
+You may distribute modified versions of the Covered Work under the following conditions:
+
+a) All modifications must be clearly identified.
+
+b) The modification date and relevant author information must be provided.
+
+c) The modified version must include this License.
+
+d) All original copyright notices must be preserved.
+
+e) The corresponding Source Code must be made available without charge.
+
+f) The modified version must remain subject to IOLT.
+
+g) Distribution must remain non-commercial.
+
+Modified versions must not be presented as unmodified original releases.
+
+5. Reciprocal Licensing
+
+Any Derivative Work distributed under this License must remain under IOLT.
+
+When a distributed program constitutes a single Derivative Work based on the Covered Work, the resulting work must be distributed under this License, to the extent permitted by applicable copyright law and the rights held by the Licensor.
+
+The corresponding Source Code of covered Derivative Works must remain available.
+
+This requirement does not automatically apply to independent works that are not based on or derived from the Covered Work.
+
+No recipient may remove the applicable licensing requirements from covered portions of a Derivative Work.
+
+6. Commercial Restrictions
+
+Commercial Use of the Covered Work is prohibited without prior written permission from the relevant copyright holder(s).
+
+Without such permission, you may not:
+
+a) Sell or resell copies of the Software.
+
+b) Charge for access to the Software or its covered modifications.
+
+c) Distribute the Covered Work as part of a paid commercial product or service.
+
+d) Use the Covered Work to provide paid commercial services.
+
+e) Monetize distribution of the Covered Work through subscriptions, advertising or similar arrangements.
+
+f) Otherwise exploit the Covered Work for commercial advantage or monetary compensation.
+
+A separate written authorization may grant exceptions to these restrictions.
+
+Personal and non-commercial use remains permitted under this License.
+
+7. Applications Based on the Covered Work
+
+This License permits developers to use the Covered Work as a foundation or component for their own applications.
+
+Such applications may be developed independently and may have their own names, interfaces and functionality.
+
+If an application incorporates or constitutes a Derivative Work of the Covered Work, the applicable reciprocal licensing and source availability requirements of this License must be respected when it is distributed.
+
+Independent components that are not derived from the Covered Work are not automatically owned by IO Lumi Team or automatically subject to IOLT.
+
+Merely communicating with an independently running program through a documented interface does not, by itself, establish that another program is a Derivative Work.
+
+8. Third-Party Software and Dependencies
+
+This License applies only to material for which the Licensor has sufficient rights to grant the permissions contained herein.
+
+Third-party libraries, engines, frameworks, modules and other dependencies remain governed by their respective licenses.
+
+Nothing in IOLT modifies, replaces or overrides the licensing conditions of third-party components.
+
+Recipients and distributors must:
+
+a) Preserve applicable third-party copyright notices.
+
+b) Include required third-party license texts.
+
+c) Respect all relevant distribution and source availability requirements.
+
+d) Avoid imposing IOLT restrictions on third-party material without authorization from its copyright holders.
+
+Where third-party licensing conditions conflict with the requirements of IOLT, the conflicting components must not be distributed as a combined work unless the necessary permissions have been obtained or the conflict has otherwise been legally resolved.
+
+9. Attribution and Integrity
+
+You must not:
+
+a) Remove original copyright notices.
+
+b) Claim authorship of code written by another person.
+
+c) Falsely identify modified versions as original works.
+
+d) Remove or conceal required licensing information.
+
+e) Misrepresent the origin or development history of the Covered Work.
+
+Modifications must be reasonably distinguishable from the original version.
+
+10. Official Releases and Project Identity
+
+IO Lumi Team is responsible for publishing and maintaining official releases of projects under its organization.
+
+Only IO Lumi Team or individuals explicitly authorized by it may represent a release as an official IO Lumi Team release.
+
+Independent developers may publish forks and modifications through their own repositories.
+
+Such projects must clearly identify themselves as unofficial and must not falsely claim authorization, endorsement or official affiliation with IO Lumi Team.
+
+This License does not grant permission to use trademarks, logos or other protected branding owned by IO Lumi Team.
+
+11. Contributions
+
+Contributors retain their copyright ownership over their original contributions unless a separate written agreement establishes otherwise.
+
+Contributions submitted for inclusion in an IOLT-licensed project must be accompanied by an explicit statement that they are offered under IOLT or another arrangement accepted by the relevant copyright holder(s).
+
+No contribution automatically transfers copyright ownership to IO Lumi Team.
+
+The rights necessary to distribute, modify and maintain a contribution must be established before it is included in an official release.
+
+12. Termination
+
+Any rights granted under this License may terminate automatically if a recipient materially violates its conditions.
+
+Following termination, the recipient must stop activities that require the terminated permissions.
+
+Where the violation can be corrected, the Licensor may provide written notice and a reasonable opportunity to correct the violation.
+
+Rights may be restored through correction of the violation or explicit written authorization from the relevant copyright holder(s), subject to applicable law.
+
+Termination does not automatically invalidate permissions independently granted to recipients who continue to comply with this License.
+
+13. Disclaimer of Warranty
+
+THE COVERED WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
+
+THE COPYRIGHT HOLDER(S) AND CONTRIBUTORS DO NOT GUARANTEE THAT THE SOFTWARE WILL OPERATE WITHOUT ERRORS, INTERRUPTIONS OR DEFECTS.
+
+YOU ASSUME THE RISKS ASSOCIATED WITH USING, MODIFYING AND DISTRIBUTING THE SOFTWARE.
+
+NOTHING IN THIS SECTION EXCLUDES WARRANTIES OR RIGHTS THAT CANNOT LEGALLY BE EXCLUDED.
+
+14. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER(S) AND CONTRIBUTORS SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING FROM THE USE OR INABILITY TO USE THE COVERED WORK.
+
+THIS INCLUDES, WHERE LEGALLY PERMITTED, LOSS OF DATA, BUSINESS INTERRUPTION AND OTHER DAMAGES RESULTING FROM SOFTWARE DEFECTS OR USE.
+
+THIS SECTION DOES NOT EXCLUDE LIABILITY THAT CANNOT BE LIMITED OR EXCLUDED UNDER APPLICABLE LAW.
+
+15. License Versions
+
+IO Lumi Team may publish subsequent versions of the IOLT License.
+
+A Covered Work distributed under a specific version of IOLT remains governed by that version unless the relevant copyright holder(s) explicitly authorize a different licensing arrangement.
+
+A new version of IOLT does not automatically change the conditions applicable to previously distributed releases.
+
+16. General Provisions
+
+This License applies worldwide.
+
+The rights granted under this License are limited to those that the Licensor is legally entitled to grant.
+
+If any provision of this License is found invalid or unenforceable, the remaining provisions shall remain effective to the extent permitted by applicable law.
+
+Nothing in this License is intended to override mandatory legal protections or requirements.
+
+The interpretation and enforcement of this License shall be subject to applicable law.
+
+17. Acceptance
+
+By exercising permissions that require authorization under this License, including modifying or distributing the Covered Work, you agree to comply with its conditions to the extent that acceptance is legally effective.
+
+If you do not agree with these conditions, you must not exercise permissions that require acceptance of this License.
+
+END OF TERMS AND CONDITIONS
+
+HOW TO APPLY THESE TERMS TO YOUR PROGRAMS
+
+To apply IOLT to a program, include this notice with the program and place a copy of the complete license in a file named LICENSE.
+
+Copyright (C) [YEAR] [NAME OF COPYRIGHT HOLDER(S)]
+
+This project is licensed under the IO Lumi Team License (IOLT), Version 1.0.
+
+You may use, study, modify and redistribute this software under the terms of IOLT.
+
+Commercial use, resale and commercial distribution are prohibited without prior written permission from the relevant copyright holder(s).
+
+The complete license text is available in the LICENSE file.
+
+For third-party components, refer to THIRD_PARTY_NOTICES.md.
+
+Official IO Lumi Team organization:
+https://github.com/IO-Lumi
+
+IO Lumi Team License (IOLT)
+Version 1.0
+2026

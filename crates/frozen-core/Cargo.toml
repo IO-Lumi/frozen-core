@@ -1,0 +1,30 @@
+[package]
+name = "frozen-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "frozen-core engine daemon and FROZ terminal frontend"
+default-run = "frozen-core"
+
+[lib]
+name = "frozen_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "frozen-core"
+path = "src/bin/frozen-core/main.rs"
+
+[[bin]]
+name = "froz"
+path = "src/bin/froz/main.rs"
+
+[dependencies]
+frozen-proxy = { path = "../.." }
+ratatui = { version = "0.30.2", default-features = false, features = ["crossterm"] }
+crossterm = "0.29"
+async-trait = "0.1"
+sha2 = "0.10"
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+url = "2"
+tokio = { version = "1", features = ["rt", "rt-multi-thread", "macros", "net", "io-util", "sync", "time", "signal"] }

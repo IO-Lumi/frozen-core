@@ -1,0 +1,71 @@
+[workspace]
+members = ["crates/frozen-core"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+
+[package]
+name = "frozen-proxy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+aes = "0.8"
+aes-gcm = "0.10"
+async-trait = "0.1"
+base64 = "0.22"
+blake2 = "0.10"
+blake3 = "1"
+bytes = "1"
+chacha20poly1305 = "0.10"
+crc32fast = "1"
+ed25519-dalek = "2"
+futures-util = { version = "0.3", features = ["io"] }
+h2 = "0.4"
+h3 = "0.0.9"
+h3-quinn = "0.0.12"
+hkdf = "0.12"
+hmac = "0.12"
+http = "1"
+md-5 = "0.10"
+netstack-smoltcp = "0.2.4"
+percent-encoding = "2"
+quinn = { version = "0.11.12", default-features = false, features = ["runtime-tokio", "rustls-ring", "log"] }
+rand = "0.8"
+rcgen = "0.14"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+rustls-native-certs = "0.8"
+rustls-pemfile = "2"
+rustls-pki-types = "1"
+sha1 = "0.10"
+sha2 = "0.10"
+sha3 = "0.10"
+smoltcp = "0.12"
+subtle = "2"
+thiserror = "2"
+tokio = { version = "1", features = ["net", "io-util", "rt", "macros", "sync", "time"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "logging", "tls12"] }
+tokio-tungstenite = "0.28"
+tokio-util = { version = "0.7", features = ["rt"] }
+tracing = "0.1"
+tun = { version = "0.7.13", features = ["async"] }
+url = "2"
+uuid = "1"
+webpki-roots = "1"
+x509-parser = "0.18"
+yamux = "0.14.1"
+
+[dev-dependencies]
+criterion = "0.8.2"
+tokio = { version = "1", features = ["full", "test-util"] }
+tracing-subscriber = "0.3"
+
+[[bench]]
+name = "proxy"
+harness = false
